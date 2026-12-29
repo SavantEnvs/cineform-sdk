@@ -1,0 +1,11 @@
+project: savantenvs/cineform-sdk
+target: fuzz_metadata
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_metadata/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_metadata
+    libfuzzer: true
+    timeout: 5

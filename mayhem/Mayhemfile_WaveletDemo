@@ -1,0 +1,11 @@
+project: savantenvs/cineform-sdk
+target: waveletdemo
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/waveletdemo/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_waveletdemo
+    libfuzzer: true
+    timeout: 20

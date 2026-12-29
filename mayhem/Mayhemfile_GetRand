@@ -1,0 +1,11 @@
+project: savantenvs/cineform-sdk
+target: getrange
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/getrange/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_GetRand
+    libfuzzer: true
+    timeout: 5
